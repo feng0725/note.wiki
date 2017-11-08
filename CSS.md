@@ -9,3 +9,9 @@
 ``` css
   background-origin:content-box
 ```
+
+3. # background-position
+  背景图定位可以设置偏移量
+``` css
+  background-position: left 10px top 20px;
+```
