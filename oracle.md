@@ -18,7 +18,7 @@ drop table table_name; 删除表
 ```
 
 ## 操作数据
-1. 插入所有字段
+1.   插入所有字段
 ```
 insert into talbe_name values(colum_value,....);插入数据values里面写入所有字段的值;
 列子:insert into  username values(1,'xxx','123');  字符串用单引号包起来
