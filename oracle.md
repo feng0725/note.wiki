@@ -51,9 +51,9 @@ insert into userinfo(id,username,userpwd) values(2,'yyy','123');
 3. 在添加时复制
     1. 语法  
     ``` insert into table_new [(column1,...)] select column1,... | *  from table_old; ```
-    2. 例子: 插入所有
+    2. 例子: 插入所有  
     ``` insert into uesrinfo_new select * from userinfo; ```
-    3. 例子: 插入字段
+    3. 例子: 插入字段  
     ``` insert into userinfo_new(id,username) select id,username from userinfo; ```
 
 ## 查询
@@ -79,3 +79,22 @@ insert into userinfo(id,username,userpwd) values(2,'yyy','123');
   ``` delete from userinfo; ```
 3. 列子: 删除特定  
   ``` delete from userinfo where username ='yyy'; ```
+
+## 非空约束
+1. 在创建表是设置非空约束  
+  ``` create table table_name(column_name datatype not null,...) ; ```   
+
+    1. 例子: 为username和userpwd 设置非空约束  
+    ``` create table userinfo_1 (id number(6,0) , username varchar2(20) not null, userpwd varchar2(20) not null); ```
+
+2. 在修改表示添加非空约束   
+    ``` ALTER TABLE table_name MODIFY column_name datatype NOT NULL; ``` 
+
+    1. 例子: 修改 userinfo表中的username字段改为非空约束  
+    ``` alter table userinfo modify username varchar2(20) not null; ```
+
+3. 修改表时 去除非空约束  
+  ``` ALTER TABLE table_name MODIFY column_name datatype NULL; ```
+
+    1. 例子 清除userinfo 表中的username的非空约束  
+    ``` alter table userinfo modify usernamevarchar2(20) null; ```
