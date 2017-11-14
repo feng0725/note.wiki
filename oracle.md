@@ -4,18 +4,26 @@
 用户信息表
 
 ## 操作表
-```
-create table table_name(column_name datatype,...); 创建表
-alter table table_name add/modify column_name datatypes;增加字段/修改字段数据类型
+1. 创建表  
+    ```create table table_name(column_name datatype,...); ```
 
-alter table table_name drop column column_name ;删除字段
+2. 增加字段/修改字段数据类型   
+    ``` alter table table_name add/modify column_name datatypes; ```
 
-alter table table_name rename column colume_name to new_column_name 修改字段名
+3. 删除字段  
+    ``` alter table table_name drop column column_name ; ```
 
-rename table_name to new_table_name ;修改表名
-truncate table table_name ;  表截断
-drop table table_name; 删除表
-```
+4. 修改字段名  
+    ``` alter table table_name rename column colume_name to new_column_name;  ``` 
+
+5.  修改表名
+  ``` rename table_name to new_table_name ; ```
+
+6. 表截断   
+  ``` truncate table table_name ;  ```
+
+7. 删除表  
+  ``` drop table table_name; ```
 
 1. 建表时复制
     1. 语法  
@@ -47,28 +55,27 @@ insert into userinfo(id,username,userpwd) values(2,'yyy','123');
     ``` insert into uesrinfo_new select * from userinfo; ```
     3. 例子: 插入字段
     ``` insert into userinfo_new(id,username) select id,username from userinfo; ```
+
 ## 查询
-1. 查询一个表内的所有数据
-```
-select * from table_name;
-```
-2. 查询指定字段
-```
-select username,userpwd from userinfo;
-```
+1. 查询一个表内的所有数据  
+  ``` select * from table_name; ```
+
+2. 查询指定字段  
+  ```select username,userpwd from userinfo; ```
+
 ## update语句
 1. 语法  
-``` update table_name set column1 = value1,... [where conditions]; ```
+  ``` update table_name set column1 = value1,... [where conditions]; ```
 2. 例子: 修改字段的所有值为'111111'  
-``` update userinfo set userpwd = '111111'; ```
+  ``` update userinfo set userpwd = '111111'; ```
 3. 例子: 修改多个字段值  
-``` update userinfo set userpwd = '111', email ='111@126.com'; ```
+  ``` update userinfo set userpwd = '111', email ='111@126.com'; ```
 4. 例子: 只更新username为'xxx'的密码为'123456'  
-``` update userinfo set userpwd = '123456' where username = 'xxx'; ```
+  ``` update userinfo set userpwd = '123456' where username = 'xxx'; ```
 ## delete 删除语句
 1. 语法  
-``` delete from table_name [where conditions]; ```  
+  ``` delete from table_name [where conditions]; ```  
 2. 列子: 删除所有  
-``` delete from userinfo; ```
+  ``` delete from userinfo; ```
 3. 列子: 删除特定  
-``` delete from userinfo where username ='yyy'; ```
+  ``` delete from userinfo where username ='yyy'; ```
