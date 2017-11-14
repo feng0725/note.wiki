@@ -98,3 +98,42 @@ insert into userinfo(id,username,userpwd) values(2,'yyy','123');
 
     1. 例子 清除userinfo 表中的username的非空约束  
     ``` alter table userinfo modify usernamevarchar2(20) null; ```
+## 主键约束
+1. 在创建表时设置主键约束
+    1. 语法  
+    ``` CREATE TABLE table_name (column_name datatype PRIMARY KEY,...); ```
+    2. 例子 新建表并给id设置一个主键约束  
+    ``` create table userinfo_p (id number(6,0) primary key, username varchar2(20), userpwd varchar2(20)); ```
+
+2. 联合主键
+    1. 语法  
+    ``` CONSTRAINT constraint_name PRIMARY KEY (column_name1,...); ```
+    2. 例子 新建表时 设置id和username为联合主键  
+    ``` create table userinfo_p1 (id number(6,0), username varchar2(20), userpwd varchar2(20), constraint pk_id_username primary key(id, username)); ```
+
+3. 修改表时添加主键约束  
+    1. 语法
+    ``` ADD CONSTRAINT constraint_name PRIMARY KEY(column_name1,...); ```
+    2. 例子: 
+
+4. 更改约束名称  
+    1. 语法  
+    ``` RENAME CONSTRAINT old_name TO new_name; ```  
+    2. 更改userinfo表的主键名为new_pk_id  
+    ```  alter table userinfo rename constraint pk_id to new_pk_id; ```
+
+5. 禁用约束  
+    1.语法  
+    ``` DISABLE|ENABLE CONSTRAINT constraint_name ; ```  
+    2. 例子 禁用userinfo的new_pk_id 约束;  
+    ``` alter table userinfo disable constraint new_pk_id; ```
+    3. 语法  
+    ``` DROP CONSTAINT constraint_name; ```
+    4. 例子, dorp表
+    ``` alter table userinfo drop constraint new_pk_id; ```
+    5. 语法  
+    ``` DROP PRIMARY KEY[CASCADE] ```
+    6. 例子  
+    ``` alter table userinfo_p drop primary key; ```
+
+## 外键约束
