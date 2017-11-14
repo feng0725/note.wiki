@@ -17,8 +17,19 @@ truncate table table_name ;  表截断
 drop table table_name; 删除表
 ```
 
+1. 建表时复制
+    1. 语法  
+    ``` create table table_new as select column1,...|*   from table_old; ```
+
+    2. 例子:复制所有到新表  
+    ``` create table userinfo_new as select * from userinfo;  ```
+
+    3.  列子:复制部门字段  
+    ``` create table userinfo_new1 as select id,usernmae from us 1. rinfo;  ```
+
 ## 操作数据
-1.   插入所有字段
+1. 插入所有字段
+
 ```
 insert into talbe_name values(colum_value,....);插入数据values里面写入所有字段的值;
 列子:insert into  username values(1,'xxx','123');  字符串用单引号包起来
