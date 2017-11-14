@@ -123,13 +123,13 @@ insert into userinfo(id,username,userpwd) values(2,'yyy','123');
     ```  alter table userinfo rename constraint pk_id to new_pk_id; ```
 
 5. 禁用约束  
-    1.语法  
+    1. 语法  
     ``` DISABLE|ENABLE CONSTRAINT constraint_name ; ```  
     2. 例子 禁用userinfo的new_pk_id 约束;  
     ``` alter table userinfo disable constraint new_pk_id; ```
     3. 语法  
     ``` DROP CONSTAINT constraint_name; ```
-    4. 例子, dorp表
+    4. 例子, dorp表  
     ``` alter table userinfo drop constraint new_pk_id; ```
     5. 语法  
     ``` DROP PRIMARY KEY[CASCADE] ```
