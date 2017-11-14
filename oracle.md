@@ -36,11 +36,17 @@ insert into talbe_name values(colum_value,....);插入数据values里面写入�
 ```
 2. 插入指定字段
 ```
-insert into table_name(key_name,key_name...) values(value,value...); 插入指定字段的值,第一个括号内写字段名,第二个括号内写字段值;
+insert into table_name(key_name,key_name...) values(value,value...);   插入指定字段的值,第一个括号内写字段名,第二个括号内写字段值;
 例子: 往username的表里插入id,username,userpwd
 insert into userinfo(id,username,userpwd) values(2,'yyy','123');
 ```
-
+3. 在添加时复制
+    1. 语法  
+    ``` insert into table_new [(column1,...)] select column1,... | *  from table_old; ```
+    2. 例子: 插入所有
+    ``` insert into uesrinfo_new select * from userinfo; ```
+    3. 例子: 插入字段
+    ``` insert into userinfo_new(id,username) select id,username from userinfo; ```
 ## 查询
 1. 查询一个表内的所有数据
 ```
@@ -50,3 +56,19 @@ select * from table_name;
 ```
 select username,userpwd from userinfo;
 ```
+## update语句
+1. 语法  
+``` update table_name set column1 = value1,... [where conditions]; ```
+2. 例子: 修改字段的所有值为'111111'  
+``` update userinfo set userpwd = '111111'; ```
+3. 例子: 修改多个字段值  
+``` update userinfo set userpwd = '111', email ='111@126.com'; ```
+4. 例子: 只更新username为'xxx'的密码为'123456'  
+``` update userinfo set userpwd = '123456' where username = 'xxx'; ```
+## delete 删除语句
+1. 语法  
+``` delete from table_name [where conditions]; ```  
+2. 列子: 删除所有  
+``` delete from userinfo; ```
+3. 列子: 删除特定  
+``` delete from userinfo where username ='yyy'; ```
