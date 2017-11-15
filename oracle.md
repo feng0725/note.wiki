@@ -171,3 +171,23 @@ insert into userinfo(id,username,userpwd) values(2,'yyy','123');
     ``` BETWEEN ... AND ``` 
   2. 例子  800-2000的值  
     ``` select * from users where salary between 800 and 2000;  ```
+  3. 例子  查询用户名为aaa或bbb的
+    ``` select * from users where username in ('aaa','dfe'); ``` 
+
+## 排序
+  1. 语法 DESC 升序 ASC 降序  
+    ```SELECT ... FROM ... [WHERE...] ORDER BY column1 DESC/ASC,... ```
+  2. 例子  
+    ``` select * from users  ORDER BY salary ASC ,id desc; ```
+
+## case ... when 语句
+  1. 语法  
+    ``` CASE column_name WHEN value1 THEN result1,... [ELSE result] END ``` 
+  2. 例子  
+    ``` select username ,case username when 'aaa' then '计算机部门' when 'dfe' then '市场部门' else '其他部门' end as 部门 from users; ```
+  3. 语法  
+   ``` CASE WHEN column_name = value1 THEN result1,...[ELSE result] END ``` 
+  4. 例子  
+    ``` select username , case when username='aaa' then '计算机部门' when username='efd' then '市场部' else '其他部门' end as 部门 from users; ``` 
+  5. 例子  
+    ``` select username ,case when salary < 800 then '工资低' when salary > 5000 then '工资高' end as 工资水品 from users; ```
