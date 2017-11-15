@@ -191,3 +191,9 @@ insert into userinfo(id,username,userpwd) values(2,'yyy','123');
     ``` select username , case when username='aaa' then '计算机部门' when username='efd' then '市场部' else '其他部门' end as 部门 from users; ``` 
   5. 例子  
     ``` select username ,case when salary < 800 then '工资低' when salary > 5000 then '工资高' end as 工资水品 from users; ```
+
+## decode 函数的使用
+  1. 语法
+    ``` decode(column_name,value1,result1,...,defaultvalue); ```
+  2. 例子  aaa-计算机部门  bbb-市场部门  
+    ``` select username ,decode(username, 'aaa','计算机部门' ,'bbb', '市场部门','其他') as 部门 from users; ``` 
