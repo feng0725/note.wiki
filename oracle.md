@@ -152,22 +152,22 @@ insert into userinfo(id,username,userpwd) values(2,'yyy','123');
   1. 算术运算符  
   ```  select id,username,salary +200 from users; ``` salary 结果+200 
   2. 比较运算符  
-  ``` select username from users where salary > 800; ``` 值大于800的显示  
-  ``` select username from users where salary > 800 AND salary <> 1500; ``` <>不等于
+  ``` select username from users where salary > 800; ``` 值大于800的显示   
+  ``` select username from users where salary > 800 AND salary <> 1500; ``` ``` <> ```不等于
 
 ## 模糊查询  
-    1. 通配符(_,%)  
+  1. 通配符(_,%)  
     _代表一个字符,%可以代表0到多个任意字符;  
-    2. 例子 开头字母为a的  
+
+  2. 例子 开头字母为a的  
     ``` select * from users where username like 'a%'; ```
-    3. 例子 查询第二字字母为a的  
+  3. 例子 查询第二字字母为a的  
     ``` select username from users where username like '_a%'; ```
-    4. 例子 包含a的  
+  4. 例子 包含a的  
     ``` select username from users where username like '%a%'; ```
 
 ## 范围查询
-    1. 语法  
+  1. 语法  
     ``` BETWEEN ... AND ``` 
-    2. 例子  800-2000的值  
+  2. 例子  800-2000的值  
     ``` select * from users where salary between 800 and 2000;  ```
-   
