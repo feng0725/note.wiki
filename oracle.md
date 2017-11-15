@@ -137,3 +137,37 @@ insert into userinfo(id,username,userpwd) values(2,'yyy','123');
     ``` alter table userinfo_p drop primary key; ```
 
 ## 外键约束
+
+## 查询
+1. 语法
+    ``` SELECT [DISTINCT] column_name1,... | * FROM table_name [WHERE conditions]; ```
+2. 设置别名
+    1. 语法  
+    ``` SELECT column_name AS new_name,... FROM table_name; ``` PS: AS可以省略.用空格隔开新旧字段即可  
+    2. 例子  
+    ``` select id as 编号 ,username as  用户名, salary  工资 from users;  ```  
+    3. 例子  
+    ``` select distinct username as 用户名 from users; ``` distinct 去除重复  
+## 运算符和表达式
+  1. 算术运算符  
+  ```  select id,username,salary +200 from users; ``` salary 结果+200 
+  2. 比较运算符  
+  ``` select username from users where salary > 800; ``` 值大于800的显示  
+  ``` select username from users where salary > 800 AND salary <> 1500; ``` <>不等于
+
+## 模糊查询  
+    1. 通配符(_,%)  
+    _代表一个字符,%可以代表0到多个任意字符;  
+    2. 例子 开头字母为a的  
+    ``` select * from users where username like 'a%'; ```
+    3. 例子 查询第二字字母为a的  
+    ``` select username from users where username like '_a%'; ```
+    4. 例子 包含a的  
+    ``` select username from users where username like '%a%'; ```
+
+## 范围查询
+    1. 语法  
+    ``` BETWEEN ... AND ``` 
+    2. 例子  800-2000的值  
+    ``` select * from users where salary between 800 and 2000;  ```
+   
