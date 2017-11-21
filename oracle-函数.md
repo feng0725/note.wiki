@@ -102,4 +102,9 @@
 
 ## 查询中使用函数
   1. 在查询中使用字符函数  
-    ``` 
+    ``` select substr(cardid,7,8) from users; ```  截取
+    ``` select replace(salary,'0','信息技术') from users; ```  替换 
+    ``` select mod(salary,10) from users; ``` 取余
+  2. 在查询中使用日期函数  
+    ``` select EXTRACT(year FROM regdate) from users; ``` 获取年份
+    ``` select * from users where extract(month from regdate) = 5; ``` 月份为5的数据 
