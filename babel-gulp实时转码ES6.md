@@ -14,7 +14,8 @@
   npm install --save-dev babel-preset-es2015
 
 5.将规则加入到.babelrc文件中    
-````    {  
+````  
+     {  
         "presets": [  
           "es2015" 
         ],  
