@@ -14,13 +14,13 @@
   npm install --save-dev babel-preset-es2015
 
 5.将规则加入到.babelrc文件中    
-    {  
+````    {  
         "presets": [  
           "es2015" 
         ],  
         "plugins": []  
       }  
-
+```
 6.配置工具
 
   6.1 安装gulp-babel
