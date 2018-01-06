@@ -46,7 +46,7 @@
   6.3实时转码
      安装gulp-watch  
 ````
-     npm install --save-dev gulp-babel
+     npm install --save-dev gulp-watch 
 ````
      配置gulpfile文件
 ````
