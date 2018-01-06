@@ -66,4 +66,6 @@
      gulp.task('default',['watch','babeljs']);
 ````
  7.配置完成，运行实现转码
+````
    gulp
+````
