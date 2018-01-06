@@ -1,6 +1,6 @@
-1.安装gulp  
+1.全局安装gulp  
 ````
-  npm install gulp
+  npm install gulp -g
 ````
 2.得到package.json文件  
 ````
