@@ -8,7 +8,7 @@
 ````
 2.全局安装Babel。
 ````
- npm install -g babel-cli  
+  npm install -g babel-cli  
   npm install -g babel-cli --save-dev  
 ````
 3.Babel的配置文件是.babelrc ，windows下新建该文件会提示必须键入文件名，解决办法是文件名如下.babelrc.
