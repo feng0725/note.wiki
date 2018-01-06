@@ -1,9 +1,0 @@
-sdafafasdfedddwasdf
-wer
-erwer+
-reqarrw
-req
-wr
-qwe
-qweqw
-re
